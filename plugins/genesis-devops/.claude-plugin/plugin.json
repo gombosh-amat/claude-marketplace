@@ -1,0 +1,8 @@
+{
+	"name": "genesis-devops",
+		"description": "A plugin with all genesis devops related tools",
+		"version": "1.0.0",
+		"author": {
+			"name": "Doron Gombosh"
+		}
+}

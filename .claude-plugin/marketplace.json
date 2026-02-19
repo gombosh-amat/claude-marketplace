@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "genesis-devops-plugins",
+  "version": "1.0.0",
+  "description": "Custom plugins for Genesis DevOps workflows including MCP server development, Jira worktree management, HLD generation, and web info retrieval",
+  "owner": {
+    "name": "Doron Gombosh"
+  },
+  "plugins": [
+    {
+      "name": "genesis-devops",
+      "description": "A plugin with all genesis devops related tools",
+      "version": "1.0.0",
+      "author": {
+        "name": "Doron Gombosh"
+      },
+      "source": "./plugins/genesis-devops",
+      "category": "development"
+    }
+  ]
+}
